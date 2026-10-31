@@ -1,7 +1,7 @@
 import Auxiliar
 {-
 Función:a_natural 
-Uso:La toma un numero entero y lo lleva a su estructura de datos Natural 
+Uso:La toma un número entero y lo lleva a su estructura de datos Natural 
 -}
 a_natural :: Int -> Nat
 a_natural 0 = Cero
