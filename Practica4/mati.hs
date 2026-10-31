@@ -12,7 +12,7 @@ mayorIgual (Cont m1) (Cont m2) = mayorIgual m1 m2
 
 {-
 Función:aplana
-Uso:convierte una matrioshka aniadaba en una lista plana de todas las matrioshkas que la componen, desde la más externa hasta la más interna
+Uso:convierte una matrioshka aniadaba en una lista plana de todas las matrioshkas que la componen, desde la más externa hasta la más interna 
 -}
 aplana :: Matrioshka -> [Matrioshka]
 aplana Mati = [Mati]
