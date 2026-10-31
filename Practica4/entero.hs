@@ -1,7 +1,7 @@
 import Auxiliar hiding (a_entero)
 {-
 Función:a_entero
-Uso:La función  que lleve un dato Natural a su valor entero
+Uso:La función  que lleve un dato Natural a su valor entero.
 -}
 a_entero :: Nat -> Int
 a_entero Cero = 0 
