@@ -11,8 +11,22 @@ graph TB
   E---G(( ))
   ```
 2) AB 3 (AB 7 (AB 12 Vacio Vacio) Vacio) (AB 6 (AB 11 Vacio Vacio)(Ab 10 Vacio))
-
-
+``` mermaid
+%%{init: {'flowchart': {'curve': 'linear'}}}%%
+graph TB
+ A((3))---B((7))
+  A---C((6))
+  B---D((12))
+  B---E(( ))
+  D---F(( ))
+  D---G(( ))
+  C---H((11))
+  C---I((10))
+  H---J(( ))
+  H---K(( ))
+  I---L(( ))
+  I---M(( ))
+```
 3) AB 8 (AB 6 (AB 1 Vacio (AB 4 (AB 2 Vacio Vacio) Vacio)) (AB 7 Vacio Vacio)) (AB 15 Vacio Vacio)
 ``` mermaid
 %%{init: {'flowchart': {'curve': 'linear'}}}%%
