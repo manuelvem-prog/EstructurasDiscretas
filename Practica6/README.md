@@ -1,5 +1,14 @@
 ## Diagramas
-
+``` mermaid
+%%{init: {'flowchart': {'curve': 'linear'}}}%%
+graph TB
+  A((4))---B(( ))
+  A---C((3))
+  C---D(( ))
+  C---E((5))
+  E---F(( ))
+  E---G(( ))
+  ```
 
 
 
