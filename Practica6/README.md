@@ -1,4 +1,5 @@
 ## Diagramas
+1) AB 4 Vacio (AB 3 Vacio (AB 5 Vacio Vacio))
 ``` mermaid
 %%{init: {'flowchart': {'curve': 'linear'}}}%%
 graph TB
