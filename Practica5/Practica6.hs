@@ -25,8 +25,9 @@ Descripción: Toma un entero x, un entero n y devuelve una lista que consta de n
 Uso: replica 2 5 = [2,2,2,2,2]
 -}
 replica :: Int -> Int -> [Int]
-replica x 0 = []
-replica x n = x : replica x (n - 1)
+replica x n
+  | n <= 0    = []
+  | otherwise = x : replica x (n - 1)
 
 {-
 Función: recuperaElemento 
