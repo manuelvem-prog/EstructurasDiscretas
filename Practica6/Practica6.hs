@@ -68,4 +68,8 @@ Uso: listaArbol [5 ,3 ,7 ,1 ,9] = AB 5 ( AB 3 ( AB 1 Vacio Vacio ) Vacio ) ( AB 
 Vacio ) )
 -}
 listaArbol :: Ord a => [a] -> Arbol a
-listaArbol xs = foldl (\arbol x -> insertar x arbol) Vacio xs
+listaArbol xs = auxiliar Vacio xs
+  where
+    auxiliar arbol [] = arbol
+    auxiliar arbol (x:xs) = auxiliar (insertar x arbol) xs
+
